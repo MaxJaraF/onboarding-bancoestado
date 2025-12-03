@@ -1,6 +1,6 @@
 # Desarrollando una aplicación con Angular y Angular CLI (Proyecto base a completar)
 
-## Pre-requisitos
+## Pre-requisitos :D
 
 ### Node
 
